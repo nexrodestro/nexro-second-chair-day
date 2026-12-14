@@ -25,4 +25,4 @@ cat /output/entry.txt
 
 `ENTRY_OUTPUT` overrides the destination for local checks.
 No dependencies and nothing random, so every run writes the
-identical 83 bytes, inside the 140-character cap.
+identical 82 bytes, inside the 140-character cap.
